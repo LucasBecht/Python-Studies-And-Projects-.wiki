@@ -1,1 +1,1 @@
-Probably use this to save every resource i find that helped me understand my codes
+i'll Probably use this to save every resource i find that helped me understand my codes, i don't really know how a Wiki should be used. guess i'll have to look into some examples later
